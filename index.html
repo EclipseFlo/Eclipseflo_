@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse_78 | Ma Chaîne YouTube</title>
+    <style>
+        :root {
+            --primary-color: #ff0000; /* Rouge YouTube */
+            --bg-color: #0f0f0f;
+            --text-color: #ffffff;
+            --card-bg: #1e1e1e;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #aaaaaa;
+            margin-bottom: 30px;
+        }
+
+        .link-card {
+            background-color: var(--card-bg);
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            display: block;
+            margin-bottom: 15px;
+            transition: transform 0.2s, background-color 0.2s;
+            border: 1px solid #333;
+            font-weight: bold;
+        }
+
+        .link-card:hover {
+            transform: scale(1.03);
+            background-color: #2a2a2a;
+            border-color: var(--primary-color);
+        }
+
+        .youtube-btn {
+            background-color: var(--primary-color);
+        }
+
+        .youtube-btn:hover {
+            background-color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/120" alt="Logo Eclipse_78" class="profile-img">
+        
+        <h1>Eclipse_78</h1>
+        <p>Bienvenue sur mon univers YouTube !</p>
+
+        <a href="https://www.youtube.com/@Eclipse_78-d8y" target="_blank" class="link-card youtube-btn">
+            S'abonner sur YouTube 🚀
+        </a>
+
+        <a href="#" class="link-card">Dernière Vidéo 🎬</a>
+        <a href="#" class="link-card">Instagram / TikTok 📸</a>
+        <a href="#" class="link-card">Contact Pro 📧</a>
+    </div>
+
+</body>
+</html>
